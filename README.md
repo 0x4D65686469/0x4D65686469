@@ -9,6 +9,3 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=plastic&logo=c%2B%2B&logoColor=white&label=and-a-little" /> :)
 </p>
-
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=0x4D65686469&layout=compact&theme=graywhite)
